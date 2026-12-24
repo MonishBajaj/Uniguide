@@ -1,7 +1,18 @@
 # Uniguide
 
-A verified, source-linked course finder, requirements and deadline tool for students going abroad to study any course in any country.
+Uniguide is a study-abroad course finder designed around verifiable admissions information. Its goal is to help students compare programs, requirements, fees, and deadlines with links to the sources behind those details.
 
-Every fact shown to a student comes from Postgres with a source link, a verified date, an effective intake cycle and a coverage tier (Listed / Extracted / Verified). The LLM extracts and explains; it never generates a deadline, fee or requirement at runtime.
+## How information is verified
 
-Development setup lands with the first feature branch.
+| Field | What it records |
+| --- | --- |
+| Source link | The page that supports the admissions information |
+| Verification date | When the source was last checked |
+| Intake cycle | The admission cycle the information applies to |
+| Coverage tier | Whether a program is listed, extracted, or verified |
+
+The product design uses Postgres for verified facts. The language model supports extraction and explanation, while the student-facing details come from stored source records.
+
+## Repository status
+
+This public repository contains the project overview. It does not currently include a runnable application or local setup instructions.
